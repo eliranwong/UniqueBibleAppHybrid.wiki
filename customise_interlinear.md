@@ -3,7 +3,7 @@ Users can customise options on displaying interlinear.
 
 # Screenshot
 
-<img src="https://github.com/eliranwong/UniqueBibleAppHybrid/blob/master/screenshots/screenshot_customise_interlinear.png">
+<img src="https://github.com/eliranwong/UniqueBibleAppHybrid/blob/main/screenshots/screenshot_customise_interlinear.png">
 
 # How?
 
